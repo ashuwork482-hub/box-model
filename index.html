@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smooth CSS Transitions</title>
+    <style>
+        /* Reset & box-sizing */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-start;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 40px;
+            color: #333;
+            line-height: 1.5;
+        }
+
+        .main {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            width: 100%;
+        }
+
+        .box {
+            width: 200px;
+            height: 200px;
+            border: 5px solid #007BFF;
+            background-color: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: all 0.5s ease;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        /* Hover Effects */
+        .circle:hover {
+            border-radius: 50%;
+            background-color: #00FFFF;
+            transform: scale(1.1);
+        }
+
+        .scale:hover {
+            transform: scale(0.5) rotate(0deg);
+            background-color: #FFD700;
+        }
+
+        .rotate:hover {
+            transform: rotate(350deg) scale(1.1);
+            background-color: #FF69B4;
+        }
+
+        /* Responsive */
+        @media (max-width: 700px) {
+            .box {
+                width: 150px;
+                height: 150px;
+            }
+        }
+
+        @media (max-width: 400px) {
+            .main {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .box {
+                width: 120px;
+                height: 120px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h2>
+        Today we learned how to add <b>Smooth Transition</b> in CSS to create visually appealing effects.<br>
+        We also studied the CSS <b>Box Model</b> including content, padding, border, and margin!
+    </h2>
+
+    <div class="main">
+        <div class="box circle"></div>
+        <div class="box rotate"></div>
+        <div class="box scale"></div>
+    </div>
+</body>
+</html>
